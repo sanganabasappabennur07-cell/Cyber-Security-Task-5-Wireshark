@@ -1,0 +1,58 @@
+Network Traffic Analysis Report
+
+1. Introduction
+This task involved capturing and analyzing live network traffic using Wireshark on a Windows computer.
+
+2. Objective
+To capture network packets and identify different protocols used for communication over a network.
+
+3. Tools Used
+- Wireshark
+- Windows 10
+- Active Wi-Fi connection
+
+4. Methodology
+1. Installed Wireshark and Npcap.
+2. Selected the active Wi-Fi network interface.
+3. Started live packet capture.
+4. Generated traffic by browsing websites.
+5. Stopped the capture after collecting network packets.
+6. Applied display filters to examine different protocols.
+7. Saved the captured traffic as a PCAP file.
+
+5. Protocol Analysis
+
+DNS (Domain Name System)
+DNS packets were identified using the `dns` display filter. The capture showed standard DNS queries and responses, including A and AAAA records. DNS translates domain names into IP addresses.
+
+TCP (Transmission Control Protocol)
+TCP packets were identified using the `tcp` display filter. TCP provides reliable communication through acknowledgements and sequence numbers.
+
+UDP (User Datagram Protocol)
+UDP traffic was examined using the `udp` display filter. The capture included UDP packets, including traffic associated with QUIC.
+
+QUIC
+QUIC packets were observed in the capture. QUIC operates over UDP and supports secure, efficient network communication.
+
+6. Observations
+- Multiple network packets were successfully captured.
+- Different source and destination IP addresses were observed.
+- DNS queries and responses were identified.
+- TCP communication and acknowledgements were observed.
+- UDP-based QUIC traffic was identified.
+- Packet details were inspected using Wireshark.
+
+7. Result
+Successfully captured live network traffic and identified DNS, TCP, UDP, and QUIC-related traffic using Wireshark.
+
+8. Conclusion
+This task provided practical experience in network packet capture, protocol identification, display filtering, and basic network traffic analysis. Wireshark helped understand how devices communicate over a network.
+
+9. Deliverables
+- Task5-Network-Traffic.pcap
+- Overall-Traffic.png
+- DNS-Traffic.png
+- TCP-Traffic.png
+- UDP-Traffic.png
+- README.md
+- Network-Traffic-Report.md
